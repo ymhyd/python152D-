@@ -1,5 +1,3 @@
-# python152D-
-python152D 基于PythonWeb的游戏系统
 ## 源码问题查看主页咨询
 
 ### 一、关键词
